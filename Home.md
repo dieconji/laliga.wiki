@@ -18,4 +18,4 @@ Devuelve un indicador de la presencia mediática en la última semana de los equ
 ## [laliga.csv](https://github.com/dieconji/laliga/tree/master/dataset/laliga.csv)
 
 # Documentación Práctica
-## [PRACTICA1.pdf](https://github.com/dieconji/laliga/PRACTICA1.pdf)
+## [PRACTICA1.pdf](https://github.com/dieconji/laliga/tree/master/PRACTICA1.pdf)
