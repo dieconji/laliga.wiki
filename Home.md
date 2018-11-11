@@ -1,5 +1,3 @@
-Welcome to the LaLiga wiki!
-
 # Autor
 Diego Contreras Jiménez
 
